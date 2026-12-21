@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Zhabyan%20Rafnan&fontSize=48&fontColor=ffffff&desc=Statistics%20%C2%B7%20Data%20Science%20%C2%B7%20Indonesian%20Open%20Data&descSize=17&descAlignY=74&color=0:020617,55:1e40af,100:6d28d9&animation=fadeIn" width="100%" alt="Zhabyan Rafnan — Statistics · Data Science · Indonesian Open Data" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Zhabyan%20Rafnan&fontSize=48&fontColor=ffffff&desc=Statistics%20%C2%B7%20Data%20Science%20%C2%B7%20Indonesian%20Open%20Data&descSize=17&descAlignY=74&color=0:020617,55:1e40af,100:6d28d9&animation=fadeIn" width="100%" alt="Zhabyan Rafnan Nur Qohharsya — Statistics · Data Science · Indonesian Open Data" />
 
 <a href="https://github.com/zhabyanrafnannq">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=780&height=45&lines=Turning+official+data+into+insight;Spatial+stats+%C2%B7+forensic+digit+tests+%C2%B7+open+data;Shipping+dashboards%2C+not+just+notebooks;If+the+government+publishes+it%2C+I+want+to+visualize+it" alt="Typing SVG" />
